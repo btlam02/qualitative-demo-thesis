@@ -534,6 +534,13 @@ video {
 #contributions .card {
   display: flex;
   min-height: 170px;
+  border-top: 3px solid var(--brand);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+#contributions .card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
 }
 
 #contributions .card-body {
@@ -541,24 +548,57 @@ video {
   flex: 1;
   flex-direction: column;
   align-items: flex-start;
+  padding: 18px 20px;
 }
 
 #contributions h3 {
-  margin: 10px 0 14px;
+  margin: 14px 0 16px;
   font-size: 1.02rem;
   line-height: 1.45;
 }
 
+.contribution-meta {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.contribution-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  height: 30px;
+  padding: 0 10px;
+  color: #fff;
+  background: var(--brand);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+
 .contribution-status {
-  display: block;
-  padding: 0;
-  color: var(--muted);
-  background: transparent;
-  border-radius: 0;
-  font-size: 0.76rem;
-  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  color: var(--brand-dark);
+  background: #ccfbf1;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 700;
   letter-spacing: 0.05em;
   text-transform: uppercase;
+}
+
+.contribution-status::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--brand);
 }
 
 .project-link {
