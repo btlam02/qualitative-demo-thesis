@@ -78,17 +78,6 @@
 
       <section id="s2s">
         <h2>Speech-to-Speech trực tiếp vs Cascade</h2>
-        <div class="table-wrap"><table class="metric-table"><thead><tr><th>Hệ thống</th><th>ASR-BLEU ↑</th><th>ASR-chrF ↑</th><th>Text BLEU ↑</th><th>Giống giọng nguồn ↑</th><th>Giây / câu ↓</th></tr></thead><tbody><tr><td>SeamlessM4T v2 (S2S trực tiếp)</td><td>27.7</td><td>50.3</td><td>38.4</td><td>0.58</td><td>0.69</td></tr><tr><td>Cascade (EVTrans)</td><td>29.6</td><td>50.9</td><td>34.7</td><td>0.76</td><td>4.92</td></tr></tbody></table></div>
-        <div class="callout">
-          <h3>Vì sao chọn cascade?</h3>
-          <ul>
-            <li>Chất lượng dịch tương đương S2S trực tiếp.</li>
-            <li>Giữ được giọng người nói gốc.</li>
-            <li>Ổn định hơn: S2S có lúc xuất sai ngôn ngữ.</li>
-            <li>Có văn bản trung gian để sửa lỗi, làm phụ đề và căn thời lượng cho bước tổng hợp khuôn mặt.</li>
-          </ul>
-        </div>
-        <h3 class="sub-title">Ví dụ</h3>
           <div class="example"><p class="ex-head"><b>FLEURS #1686</b> — Cascade giữ giọng người nói gốc.</p>
             <div class="table-wrap"><table class="ex-table"><tbody><tr><th>Nguồn tiếng Anh</th><td>As a result, the process of an organization working together to overcome an obstacle can lead to a new innovative process to serve the customer&#x27;s need.</td><td><audio controls preload="none" src="media/s2s/fleurs_1686_en.mp3"></audio></td></tr><tr><th>Tham chiếu</th><td>Vì vậy, quá trình tổ chức làm việc cùng nhau để vượt qua một trở ngại nào đó có thể đưa đến quá trình cải tiến mới để phục vụ nhu cầu của khách hàng.</td><td></td></tr><tr><th>S2S trực tiếp</th><td>Kết quả là, quá trình của một tổ chức làm việc cùng nhau để vượt qua một trở ngại có thể dẫn đến một quá trình sáng tạo mới để phục vụ nhu cầu của khách hàng.</td><td><audio controls preload="none" src="media/s2s/fleurs_1686_seamless.mp3"></audio></td></tr><tr><th>Cascade</th><td>Kết quả là, quá trình của một tổ chức làm việc cùng nhau để vượt qua một trở ngại có thể dẫn đến một quá trình mới, sáng tạo để phục vụ nhu cầu của khách hàng.</td><td><audio controls preload="none" src="media/s2s/fleurs_1686_cascade.mp3"></audio></td></tr></tbody></table></div></div>
           <div class="example"><p class="ex-head"><b>Clip VTV4</b> — S2S xuất ra tiếng Anh thay vì tiếng Việt.</p>
