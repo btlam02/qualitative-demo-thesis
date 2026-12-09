@@ -480,8 +480,8 @@ video {
 .video-matrix {
   width: 100%;
   display: grid;
-  grid-template-columns: repeat(6, minmax(190px, 1fr));
-  min-width: 1140px;
+  grid-template-columns: repeat(5, minmax(190px, 1fr));
+  min-width: 950px;
 }
 
 .matrix-head,
@@ -512,11 +512,11 @@ video {
   border-bottom: 1px solid var(--line);
 }
 
-.video-matrix > :nth-child(6n) {
+.video-matrix > :nth-child(5n) {
   border-right: 0;
 }
 
-.video-matrix > :nth-last-child(-n+6) {
+.video-matrix > :nth-last-child(-n+5) {
   border-bottom: 0;
 }
 

@@ -13,8 +13,8 @@ pipeline:
   DeepSeek, and Qwen, using shared FLORES-200 samples.
 - Five newly generated Vietnamese TTS prompts, each playable for MMS-TTS-VIE
   and VoxCPM2 (10 audio files).
-- Three short qualitative lip-sync clips per selected model: IP-LAP, LoRA-Talk,
-  Wav2Lip, MuseTalk, LatentSync, and Diff2Lip (18 videos).
+- Short qualitative lip-sync clips per selected model: IP-LAP, LoRA-Talk,
+  Wav2Lip, LatentSync, and Diff2Lip.
 
 Media is intentionally limited to short research excerpts. No checkpoint,
 environment file, API key, or training dataset belongs in this repository.
